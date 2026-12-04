@@ -1,14 +1,16 @@
 {
     "name": "AC:NH Notes",
     "short_name": "AC:NH Notes",
+    "start_url": "./",
+    "scope": "./",
     "icons": [
         {
             "src": "android-chrome-96x96.png",
-            "sizes": "192x192",
+            "sizes": "96x96",
             "type": "image/png"
         }
     ],
-    "theme_color": "#fc0a41",
-    "background_color": "#121212",
+    "theme_color": "#7bc943",
+    "background_color": "#fffae5",
     "display": "standalone"
 }
